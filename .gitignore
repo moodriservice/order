@@ -1,0 +1,9 @@
+# 金鑰／憑證，不進版控（這個 repo 是公開網站，推上去就收不回來）
+.env
+.env.*
+!.env.example
+# 憑證私鑰與金鑰檔（2026-12-18 補，原本只擋 .env）
+*.pem
+*.key
+# secrets.json、secrets.yaml 這類放機密的檔案
+secrets.*
